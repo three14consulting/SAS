@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_billionaires_multi_appearances",
+  "source_file": "SAS_01_Base_Programming/SAS_01_Base_Programming.sas",
+  "source_blob_sha": "ad06c48f87ba32b1d78e2e72c1e9018d9db22ed7",
+  "source_commit": "516f0030049d4c8013a457b08645f2bdb8c601a6",
+  "notes": "BY-group FIRST./LAST. processing with RETAIN to find billionaires appearing on more than one list; sample deliberately repeats Bill Gates across 3 years so the branch fires."
+}

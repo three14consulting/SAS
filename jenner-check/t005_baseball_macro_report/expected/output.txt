@@ -1,0 +1,203 @@
+                                                    Roster of Boston
+
+
+  Obs            NAME  POSITION
+-----  --------------  --------
+    1  Baylor, Don     DH
+    2  Boggs, Wade     3B
+    3  Buckner, Bill   1B
+    4  Clemens, Roger  P
+    5  Evans, Dwight   RF
+    6  Rice, Jim       LF
+
+                                                   Roster of New York
+
+
+  Obs                NAME  POSITION
+-----  ------------------  --------
+    1  Carter, Gary        C
+    2  Gooden, Dwight      P
+    3  Henderson, Rickey   LF
+    4  Hernandez, Keith    1B
+    5  Mattingly, Don      1B
+    6  Mitchell, Kevin     SS
+    7  Strawberry, Darryl  RF
+    8  Wilson, Mookie      CF
+    9  Winfield, Dave      RF
+
+                                                  Roster of Minnesota
+
+
+  Obs            NAME  POSITION
+-----  --------------  --------
+    1  Brunansky, Tom  RF
+    2  Hrbek, Kent     1B
+    3  Puckett, Kirby  CF
+
+                                                  Roster of San Diego
+
+
+  Obs               NAME  POSITION
+-----  -----------------  --------
+    1  Gwynn, Tony        RF
+    2  McReynolds, Kevin  CF
+
+                                                  Roster of Baltimore
+
+
+  Obs           NAME  POSITION
+-----  -------------  --------
+    1  Dempsey, Rick  C
+    2  Murray, Eddie  1B
+    3  Ripken, Cal    SS
+
+                                                 Roster of Kansas City
+
+
+  Obs           NAME  POSITION
+-----  -------------  --------
+    1  Brett, George  3B
+
+                                                   Roster of Montreal
+
+
+  Obs           NAME  POSITION
+-----  -------------  --------
+    1  Brooks, Hubie  SS
+    2  Dawson, Andre  CF
+    3  Raines, Tim    LF
+
+                                                  Roster of Milwaukee
+
+
+  Obs          NAME  POSITION
+-----  ------------  --------
+    1  Yount, Robin  CF
+
+                                                   Roster of Chicago
+
+
+  Obs            NAME  POSITION
+-----  --------------  --------
+    1  Baines, Harold  RF
+    2  Sandberg, Ryne  2B
+
+                                                   Roster of Atlanta
+
+
+  Obs          NAME  POSITION
+-----  ------------  --------
+    1  Horner, Bob   1B
+    2  James, Dion   LF
+    3  Murphy, Dale  CF
+
+                                                 Roster of Philadelphia
+
+
+  Obs            NAME  POSITION
+-----  --------------  --------
+    1  Hayes, Von      1B
+    2  Samuel, Juan    2B
+    3  Schmidt, Mike   3B
+    4  Thompson, Milt  CF
+
+                                                   Roster of Detroit
+
+
+  Obs            NAME  POSITION
+-----  --------------  --------
+    1  Lemon, Chet     CF
+    2  Parrish, Lance  C
+    3  Trammell, Alan  SS
+
+                                                   Roster of Toronto
+
+
+  Obs             NAME  POSITION
+-----  ---------------  --------
+    1  Barfield, Jesse  RF
+    2  Bell, George     LF
+    3  Moseby, Lloyd    CF
+
+                                                  Roster of Cincinnati
+
+
+  Obs          NAME  POSITION
+-----  ------------  --------
+    1  Bell, Buddy   3B
+    2  Daniels, Kal  LF
+    3  Davis, Eric   CF
+    4  Diaz, Bo      C
+    5  Parker, Dave  RF
+    6  Rose, Pete    1B
+
+                                                   Roster of St Louis
+
+
+  Obs              NAME  POSITION
+-----  ----------------  --------
+    1  Clark, Jack       1B
+    2  Coleman, Vince    LF
+    3  Herr, Tommy       2B
+    4  McGee, Willie     CF
+    5  Pendleton, Terry  3B
+    6  Smith, Ozzie      SS
+
+                                                   Roster of Oakland
+
+
+  Obs              NAME  POSITION
+-----  ----------------  --------
+    1  Canseco, Jose     RF
+    2  Davis, Mike       RF
+    3  Lansford, Carney  3B
+
+                                                 Roster of Los Angeles
+
+
+  Obs                  NAME  POSITION
+-----  --------------------  --------
+    1  Guerrero, Pedro       3B
+    2  Sax, Steve            2B
+    3  Valenzuela, Fernando  P
+
+                                                   Roster of Houston
+
+
+  Obs          NAME  POSITION
+-----  ------------  --------
+    1  Ashby, Alan   C
+    2  Bass, Kevin   RF
+    3  Davis, Glenn  1B
+
+                                                  Roster of California
+
+
+  Obs            NAME  POSITION
+-----  --------------  --------
+    1  Downing, Brian  LF
+    2  Joyner, Wally   1B
+
+                                                  Roster of Cleveland
+
+
+  Obs             NAME  POSITION
+-----  ---------------  --------
+    1  Bernazard, Tony  2B
+    2  Jacoby, Brook    3B
+
+                                                   Roster of Seattle
+
+
+  Obs              NAME  POSITION
+-----  ----------------  --------
+    1  Bradley, Phil     LF
+    2  Tartabull, Danny  RF
+
+                                                  Roster of Pittsburgh
+
+
+  Obs         NAME  POSITION
+-----  -----------  --------
+    1  Ray, Johnny  2B
+

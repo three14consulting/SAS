@@ -1,0 +1,161 @@
+                                             Sample of Billionaires Dataset
+
+
+  Obs                  name  company_name  company_relationship  company_sector  company_type  gender       location  location_code         region          wealth_type          wealth_how  wealth_how_industry  wealth_inherited  rank  year  company_founded  age        location_gdp  wealth_bn
+-----  --------------------  ------------  --------------------  --------------  ------------  ------  -------------  -------------  -------------  -------------------  ------------------  -------------------  ----------------  ----  ----  ---------------  ---  ------------------  ---------
+    1  Bill Gates            Microsoft     founder                Software       new           male    United States  USA            North America  founder non-finance  New Sectors         Technology-Computer  not inherited        1  1996             1975   40   8,100,000,000,000       18.5
+    2  Bill Gates            Microsoft     founder                Software       new           male    United States  USA            North America  founder non-finance  New Sectors         Technology-Computer  not inherited        1  2001             1975   45  10,600,000,000,000       58.7
+    3  Bill Gates            Microsoft     founder                Software       new           male    United States  USA            North America  founder non-finance  New Sectors         Technology-Computer  not inherited        1  2014             1975   58                   0         76
+    4  Hans and Gad Rausing  Tetra Pak     relation              food packaging  new           male    Sweden         SWE            Europe         inherited            Traded Sectors      Consumer             father              10  1996             1951    0     288,000,000,000          9
+    5  Stefan Persson         H&M          relation               fashion         new          male    Sweden         SWE            Europe         inherited            Traded Sectors      Consumer             father              12  2014             1947   66                   0       34.4
+    6  Ingvar Kamprad        IKEA          founder               furniture       new           male    Sweden         SWE            Europe         founder non-finance  Non-Traded Sectors  Retail, Restaurant   not inherited       17  2001             1943   74     240,000,000,000         13
+    7  Kirsten Rausing       Tetra Pak     relation              food packaging  new           female  Sweden         SWE            Europe         inherited            Traded Sectors      Consumer             3rd generation      31  2001             1951    0     240,000,000,000          9
+    8  Hans Rausing          Tetra Pak     relation              food packaging  new           male    Sweden         SWE            Europe         inherited            Traded Sectors      Consumer             father              40  2001             1951   74     240,000,000,000        7.7
+    9  Stefan Persson         H&M          relation               fashion         new          male    Sweden         SWE            Europe         inherited            Traded Sectors      Consumer             father              64  2001             1947   53     240,000,000,000        5.3
+   10  Hans Rausing          Tetra Pak     relation              food packaging  new           male    Sweden         SWE            Europe         inherited            Traded Sectors      Consumer             father              92  2014             1944   87                   0         12
+
+... 21 more observations (showing 10 of 31)
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: WORK.billionaires
+Observations:  31
+Variables:     19
+
+Variables (in alphabetical order):
+
+  #  Variable              Type    Len  Format    Label
+---  --------------------  ----  -----  --------  -----
+  1  age                    Num      8            
+  2  company_founded        Num      8            
+  3  company_name          Char     59            
+  4  company_relationship  Char     46            
+  5  company_sector        Char     52            
+  6  company_type          Char     22            
+  7  gender                Char     14            
+  8  location              Char     20            
+  9  location_code         Char      6            
+ 10  location_gdp           Num      8  COMMA20.  
+ 11  name                  Char     45            
+ 12  rank                   Num      8            
+ 13  region                Char     24            
+ 14  wealth_bn              Num      8            
+ 15  wealth_how            Char     18            
+ 16  wealth_how_industry   Char     31            
+ 17  wealth_inherited      Char     24            
+ 18  wealth_type           Char     24            
+ 19  year                   Num      8            
+
+-------------------------------------------------------------------------------
+
+                                           Frequencies of Character Variables
+
+                                                   The FREQ Procedure
+
+                                                  Cumulative    Cumulative
+company_relationship    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------------------
+relation                       15     51.72           15        51.72
+founder                        12     41.38           27        93.10
+founder/chairman                1      3.45           28        96.55
+investor                        1      3.45           29       100.00
+
+                                          Cumulative    Cumulative
+company_type    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------
+new                    25     83.33           25        83.33
+ new                    2      6.67           27        90.00
+aquired                 2      6.67           29        96.67
+merger                  1      3.33           30       100.00
+
+                                    Cumulative    Cumulative
+gender    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+male             25     86.21           25        86.21
+female            4     13.79           29       100.00
+
+                                            Cumulative    Cumulative
+location          Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------------
+United States            12     38.71           12        38.71
+Sweden                    8     25.81           20        64.52
+Cyprus                    1      3.23           21        67.74
+France                    1      3.23           22        70.97
+Germany                   1      3.23           23        74.19
+Hong Kong                 1      3.23           24        77.42
+Kuwait                    1      3.23           25        80.65
+Netherlands               1      3.23           26        83.87
+Portugal                  1      3.23           27        87.10
+Switzerland               1      3.23           28        90.32
+Taiwan                    1      3.23           29        93.55
+Turkey                    1      3.23           30        96.77
+United Kingdom            1      3.23           31       100.00
+
+                                           Cumulative    Cumulative
+location_code    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------
+USA                     12     38.71           12        38.71
+SWE                      8     25.81           20        64.52
+CHE                      1      3.23           21        67.74
+CYP                      1      3.23           22        70.97
+DEU                      1      3.23           23        74.19
+FRA                      1      3.23           24        77.42
+GBR                      1      3.23           25        80.65
+HKG                      1      3.23           26        83.87
+KWT                      1      3.23           27        87.10
+NLD                      1      3.23           28        90.32
+PRT                      1      3.23           29        93.55
+TUR                      1      3.23           30        96.77
+Taiwan                   1      3.23           31       100.00
+
+                                                      Cumulative    Cumulative
+region                      Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------------------
+Europe                             15     48.39           15        48.39
+North America                      12     38.71           27        87.10
+East Asia                           2      6.45           29        93.55
+Middle East/North Africa            2      6.45           31       100.00
+
+                                                      Cumulative    Cumulative
+wealth_type                 Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------------------
+inherited                          16     53.33           16        53.33
+founder non-finance                 9     30.00           25        83.33
+self-made finance                   3     10.00           28        93.33
+executive                           1      3.33           29        96.67
+privatized and resources            1      3.33           30       100.00
+
+                                                Cumulative    Cumulative
+wealth_how            Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------------
+Traded Sectors               11     35.48           11        35.48
+Financial                     7     22.58           18        58.06
+Non-Traded Sectors            5     16.13           23        74.19
+New Sectors                   4     12.90           27        87.10
+Resource Related              3      9.68           30        96.77
+0                             1      3.23           31       100.00
+
+                                                     Cumulative    Cumulative
+wealth_how_industry        Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------------------
+Consumer                          10     32.26           10        32.26
+Technology-Computer                4     12.90           14        45.16
+Energy                             3      9.68           17        54.84
+Real Estate                        3      9.68           20        64.52
+Retail, Restaurant                 3      9.68           23        74.19
+Diversified financial              2      6.45           25        80.65
+Media                              2      6.45           27        87.10
+Money Management                   2      6.45           29        93.55
+Non-consumer industrial            1      3.23           30        96.77
+Other                              1      3.23           31       100.00
+
+                                                      Cumulative    Cumulative
+wealth_inherited            Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------------------
+not inherited                      15     48.39           15        48.39
+father                              9     29.03           24        77.42
+3rd generation                      5     16.13           29        93.55
+4th generation                      1      3.23           30        96.77
+5th generation or longer            1      3.23           31       100.00

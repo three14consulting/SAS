@@ -1,0 +1,9 @@
+                                    Billionaires With More Than One List Appearance
+
+
+  Obs            NAME  APPEARANCES  YEAR_ENTERED  MOST_RECENT_YEAR  WEALTH_ENTERED  MOST_RECENT_WEALTH  WEALTH_CHG
+-----  --------------  -----------  ------------  ----------------  --------------  ------------------  ----------
+    1  Bill Gates                3          1996              2014            18.5                  76        57.5
+    2  Hans Rausing              2          2001              2014             7.7                  12         4.3
+    3  Stefan Persson            2          2001              2014             5.3                34.4        29.1
+
