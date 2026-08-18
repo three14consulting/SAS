@@ -1,0 +1,32 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA billionaires
+
+NOTE: Processing inline DATALINES (31 lines)
+
+NOTE: Read 31 rows from DATALINES.
+NOTE: Wrote billionaires (31 rows, 19 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=billionaires
+
+NOTE: Read 31 rows from billionaires.
+NOTE: Wrote billionaires (31 rows, 19 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA multiple_appearances
+
+
+NOTE: Read 31 rows from billionaires.
+NOTE: Wrote multiple_appearances (3 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=multiple_appearances
+
+NOTE: Read 3 rows from .
+NOTE: Wrote  (3 rows, 7 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Billionaires With More Than One List Appearance.
+NOTE: PROC PRINT data=multiple_appearances
+
+NOTE: PROC PRINT completed: 3 observations printed, 7 variables

@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_billionaires_summary_transpose",
+  "source_file": "SAS_01_Base_Programming/SAS_01_Base_Programming.sas",
+  "source_blob_sha": "ad06c48f87ba32b1d78e2e72c1e9018d9db22ed7",
+  "source_commit": "516f0030049d4c8013a457b08645f2bdb8c601a6",
+  "notes": "PROC SUMMARY + PROC TRANSPOSE to pivot billionaire counts by country/year into wide format; same 31-row billionaires sample."
+}

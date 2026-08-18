@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_billionaires_import_freq",
+  "source_file": "SAS_01_Base_Programming/SAS_01_Base_Programming.sas",
+  "source_blob_sha": "ad06c48f87ba32b1d78e2e72c1e9018d9db22ed7",
+  "source_commit": "516f0030049d4c8013a457b08645f2bdb8c601a6",
+  "notes": "Import (FILENAME/INFILE->INFILE DATALINES) + PROC PRINT + PROC DATASETS/CONTENTS + PROC FREQ on billionaires data; sampled 31 rows from the repo's billionaires.csv (public CORGIS/Forbes dataset)."
+}

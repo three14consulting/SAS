@@ -1,0 +1,712 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC SQL 
+
+NOTE: Macro variable TEAM1 = Boston
+NOTE: Macro variable TEAM2 = New York
+NOTE: Macro variable TEAM3 = Minnesota
+NOTE: Macro variable TEAM4 = San Diego
+NOTE: Macro variable TEAM5 = Baltimore
+NOTE: Macro variable TEAM6 = Kansas City
+NOTE: Macro variable TEAM7 = Montreal
+NOTE: Macro variable TEAM8 = Milwaukee
+NOTE: Macro variable TEAM9 = Chicago
+NOTE: Macro variable TEAM10 = Atlanta
+NOTE: Macro variable TEAM11 = Philadelphia
+NOTE: Macro variable TEAM12 = Detroit
+NOTE: Macro variable TEAM13 = Toronto
+NOTE: Macro variable TEAM14 = Cincinnati
+NOTE: Macro variable TEAM15 = St Louis
+NOTE: Macro variable TEAM16 = Oakland
+NOTE: Macro variable TEAM17 = Los Angeles
+NOTE: Macro variable TEAM18 = Houston
+NOTE: Macro variable TEAM19 = California
+NOTE: Macro variable TEAM20 = Cleveland
+NOTE: Macro variable TEAM21 = Seattle
+NOTE: Macro variable TEAM22 = Pittsburgh
+NOTE: PROC SQL statement used.
+MLOGIC(PRINT_REPORT):  Beginning execution.
+MLOGIC(PRINT_REPORT):  Parameter DATASET has value sashelp.baseball
+MLOGIC(PRINT_REPORT):  Parameter VARIAB has value name position
+SYMBOLGEN:  Macro variable SQLOBS resolves to 22
+SYMBOLGEN:  Macro variable DATASET resolves to sashelp.baseball
+SYMBOLGEN:  Macro variable I resolves to 1
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable I resolves to 1
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable TEAM1 resolves to Boston
+SYMBOLGEN:  Macro variable TEAM1 resolves to Boston
+SYMBOLGEN:  Macro variable DATASET resolves to sashelp.baseball
+SYMBOLGEN:  Macro variable I resolves to 2
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable I resolves to 2
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable TEAM2 resolves to New York
+SYMBOLGEN:  Macro variable TEAM2 resolves to New York
+SYMBOLGEN:  Macro variable DATASET resolves to sashelp.baseball
+SYMBOLGEN:  Macro variable I resolves to 3
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable I resolves to 3
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable TEAM3 resolves to Minnesota
+SYMBOLGEN:  Macro variable TEAM3 resolves to Minnesota
+SYMBOLGEN:  Macro variable DATASET resolves to sashelp.baseball
+SYMBOLGEN:  Macro variable I resolves to 4
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable I resolves to 4
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable TEAM4 resolves to San Diego
+SYMBOLGEN:  Macro variable TEAM4 resolves to San Diego
+SYMBOLGEN:  Macro variable DATASET resolves to sashelp.baseball
+SYMBOLGEN:  Macro variable I resolves to 5
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable I resolves to 5
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable TEAM5 resolves to Baltimore
+SYMBOLGEN:  Macro variable TEAM5 resolves to Baltimore
+SYMBOLGEN:  Macro variable DATASET resolves to sashelp.baseball
+SYMBOLGEN:  Macro variable I resolves to 6
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable I resolves to 6
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable TEAM6 resolves to Kansas City
+SYMBOLGEN:  Macro variable TEAM6 resolves to Kansas City
+SYMBOLGEN:  Macro variable DATASET resolves to sashelp.baseball
+SYMBOLGEN:  Macro variable I resolves to 7
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable I resolves to 7
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable TEAM7 resolves to Montreal
+SYMBOLGEN:  Macro variable TEAM7 resolves to Montreal
+SYMBOLGEN:  Macro variable DATASET resolves to sashelp.baseball
+SYMBOLGEN:  Macro variable I resolves to 8
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable I resolves to 8
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable TEAM8 resolves to Milwaukee
+SYMBOLGEN:  Macro variable TEAM8 resolves to Milwaukee
+SYMBOLGEN:  Macro variable DATASET resolves to sashelp.baseball
+SYMBOLGEN:  Macro variable I resolves to 9
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable I resolves to 9
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable TEAM9 resolves to Chicago
+SYMBOLGEN:  Macro variable TEAM9 resolves to Chicago
+SYMBOLGEN:  Macro variable DATASET resolves to sashelp.baseball
+SYMBOLGEN:  Macro variable I resolves to 10
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable I resolves to 10
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable TEAM10 resolves to Atlanta
+SYMBOLGEN:  Macro variable TEAM10 resolves to Atlanta
+SYMBOLGEN:  Macro variable DATASET resolves to sashelp.baseball
+SYMBOLGEN:  Macro variable I resolves to 11
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable I resolves to 11
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable TEAM11 resolves to Philadelphia
+SYMBOLGEN:  Macro variable TEAM11 resolves to Philadelphia
+SYMBOLGEN:  Macro variable DATASET resolves to sashelp.baseball
+SYMBOLGEN:  Macro variable I resolves to 12
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable I resolves to 12
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable TEAM12 resolves to Detroit
+SYMBOLGEN:  Macro variable TEAM12 resolves to Detroit
+SYMBOLGEN:  Macro variable DATASET resolves to sashelp.baseball
+SYMBOLGEN:  Macro variable I resolves to 13
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable I resolves to 13
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable TEAM13 resolves to Toronto
+SYMBOLGEN:  Macro variable TEAM13 resolves to Toronto
+SYMBOLGEN:  Macro variable DATASET resolves to sashelp.baseball
+SYMBOLGEN:  Macro variable I resolves to 14
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable I resolves to 14
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable TEAM14 resolves to Cincinnati
+SYMBOLGEN:  Macro variable TEAM14 resolves to Cincinnati
+SYMBOLGEN:  Macro variable DATASET resolves to sashelp.baseball
+SYMBOLGEN:  Macro variable I resolves to 15
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable I resolves to 15
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable TEAM15 resolves to St Louis
+SYMBOLGEN:  Macro variable TEAM15 resolves to St Louis
+SYMBOLGEN:  Macro variable DATASET resolves to sashelp.baseball
+SYMBOLGEN:  Macro variable I resolves to 16
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable I resolves to 16
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable TEAM16 resolves to Oakland
+SYMBOLGEN:  Macro variable TEAM16 resolves to Oakland
+SYMBOLGEN:  Macro variable DATASET resolves to sashelp.baseball
+SYMBOLGEN:  Macro variable I resolves to 17
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable I resolves to 17
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable TEAM17 resolves to Los Angeles
+SYMBOLGEN:  Macro variable TEAM17 resolves to Los Angeles
+SYMBOLGEN:  Macro variable DATASET resolves to sashelp.baseball
+SYMBOLGEN:  Macro variable I resolves to 18
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable I resolves to 18
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable TEAM18 resolves to Houston
+SYMBOLGEN:  Macro variable TEAM18 resolves to Houston
+SYMBOLGEN:  Macro variable DATASET resolves to sashelp.baseball
+SYMBOLGEN:  Macro variable I resolves to 19
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable I resolves to 19
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable TEAM19 resolves to California
+SYMBOLGEN:  Macro variable TEAM19 resolves to California
+SYMBOLGEN:  Macro variable DATASET resolves to sashelp.baseball
+SYMBOLGEN:  Macro variable I resolves to 20
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable I resolves to 20
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable TEAM20 resolves to Cleveland
+SYMBOLGEN:  Macro variable TEAM20 resolves to Cleveland
+SYMBOLGEN:  Macro variable DATASET resolves to sashelp.baseball
+SYMBOLGEN:  Macro variable I resolves to 21
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable I resolves to 21
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable TEAM21 resolves to Seattle
+SYMBOLGEN:  Macro variable TEAM21 resolves to Seattle
+SYMBOLGEN:  Macro variable DATASET resolves to sashelp.baseball
+SYMBOLGEN:  Macro variable I resolves to 22
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable I resolves to 22
+SYMBOLGEN:  Macro variable VARIAB resolves to name position
+SYMBOLGEN:  Macro variable TEAM22 resolves to Pittsburgh
+SYMBOLGEN:  Macro variable TEAM22 resolves to Pittsburgh
+MPRINT(PRINT_REPORT):   proc sort data = sashelp.baseball(where=(team=DQUOTEBostonDQUOTE))
+MPRINT(PRINT_REPORT):   out = sorteddataset;
+MPRINT(PRINT_REPORT):   by name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   Title "Roster of Boston";
+MPRINT(PRINT_REPORT):   proc print data = sorteddataset;
+MPRINT(PRINT_REPORT):   var name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc datasets nodetails nolist;
+MPRINT(PRINT_REPORT):   delete sorteddataset;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc sort data = sashelp.baseball(where=(team=DQUOTENew YorkDQUOTE))
+MPRINT(PRINT_REPORT):   out = sorteddataset;
+MPRINT(PRINT_REPORT):   by name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   Title "Roster of New York";
+MPRINT(PRINT_REPORT):   proc print data = sorteddataset;
+MPRINT(PRINT_REPORT):   var name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc datasets nodetails nolist;
+MPRINT(PRINT_REPORT):   delete sorteddataset;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc sort data = sashelp.baseball(where=(team=DQUOTEMinnesotaDQUOTE))
+MPRINT(PRINT_REPORT):   out = sorteddataset;
+MPRINT(PRINT_REPORT):   by name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   Title "Roster of Minnesota";
+MPRINT(PRINT_REPORT):   proc print data = sorteddataset;
+MPRINT(PRINT_REPORT):   var name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc datasets nodetails nolist;
+MPRINT(PRINT_REPORT):   delete sorteddataset;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc sort data = sashelp.baseball(where=(team=DQUOTESan DiegoDQUOTE))
+MPRINT(PRINT_REPORT):   out = sorteddataset;
+MPRINT(PRINT_REPORT):   by name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   Title "Roster of San Diego";
+MPRINT(PRINT_REPORT):   proc print data = sorteddataset;
+MPRINT(PRINT_REPORT):   var name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc datasets nodetails nolist;
+MPRINT(PRINT_REPORT):   delete sorteddataset;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc sort data = sashelp.baseball(where=(team=DQUOTEBaltimoreDQUOTE))
+MPRINT(PRINT_REPORT):   out = sorteddataset;
+MPRINT(PRINT_REPORT):   by name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   Title "Roster of Baltimore";
+MPRINT(PRINT_REPORT):   proc print data = sorteddataset;
+MPRINT(PRINT_REPORT):   var name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc datasets nodetails nolist;
+MPRINT(PRINT_REPORT):   delete sorteddataset;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc sort data = sashelp.baseball(where=(team=DQUOTEKansas CityDQUOTE))
+MPRINT(PRINT_REPORT):   out = sorteddataset;
+MPRINT(PRINT_REPORT):   by name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   Title "Roster of Kansas City";
+MPRINT(PRINT_REPORT):   proc print data = sorteddataset;
+MPRINT(PRINT_REPORT):   var name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc datasets nodetails nolist;
+MPRINT(PRINT_REPORT):   delete sorteddataset;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc sort data = sashelp.baseball(where=(team=DQUOTEMontrealDQUOTE))
+MPRINT(PRINT_REPORT):   out = sorteddataset;
+MPRINT(PRINT_REPORT):   by name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   Title "Roster of Montreal";
+MPRINT(PRINT_REPORT):   proc print data = sorteddataset;
+MPRINT(PRINT_REPORT):   var name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc datasets nodetails nolist;
+MPRINT(PRINT_REPORT):   delete sorteddataset;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc sort data = sashelp.baseball(where=(team=DQUOTEMilwaukeeDQUOTE))
+MPRINT(PRINT_REPORT):   out = sorteddataset;
+MPRINT(PRINT_REPORT):   by name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   Title "Roster of Milwaukee";
+MPRINT(PRINT_REPORT):   proc print data = sorteddataset;
+MPRINT(PRINT_REPORT):   var name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc datasets nodetails nolist;
+MPRINT(PRINT_REPORT):   delete sorteddataset;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc sort data = sashelp.baseball(where=(team=DQUOTEChicagoDQUOTE))
+MPRINT(PRINT_REPORT):   out = sorteddataset;
+MPRINT(PRINT_REPORT):   by name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   Title "Roster of Chicago";
+MPRINT(PRINT_REPORT):   proc print data = sorteddataset;
+MPRINT(PRINT_REPORT):   var name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc datasets nodetails nolist;
+MPRINT(PRINT_REPORT):   delete sorteddataset;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc sort data = sashelp.baseball(where=(team=DQUOTEAtlantaDQUOTE))
+MPRINT(PRINT_REPORT):   out = sorteddataset;
+MPRINT(PRINT_REPORT):   by name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   Title "Roster of Atlanta";
+MPRINT(PRINT_REPORT):   proc print data = sorteddataset;
+MPRINT(PRINT_REPORT):   var name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc datasets nodetails nolist;
+MPRINT(PRINT_REPORT):   delete sorteddataset;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc sort data = sashelp.baseball(where=(team=DQUOTEPhiladelphiaDQUOTE))
+MPRINT(PRINT_REPORT):   out = sorteddataset;
+MPRINT(PRINT_REPORT):   by name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   Title "Roster of Philadelphia";
+MPRINT(PRINT_REPORT):   proc print data = sorteddataset;
+MPRINT(PRINT_REPORT):   var name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc datasets nodetails nolist;
+MPRINT(PRINT_REPORT):   delete sorteddataset;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc sort data = sashelp.baseball(where=(team=DQUOTEDetroitDQUOTE))
+MPRINT(PRINT_REPORT):   out = sorteddataset;
+MPRINT(PRINT_REPORT):   by name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   Title "Roster of Detroit";
+MPRINT(PRINT_REPORT):   proc print data = sorteddataset;
+MPRINT(PRINT_REPORT):   var name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc datasets nodetails nolist;
+MPRINT(PRINT_REPORT):   delete sorteddataset;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc sort data = sashelp.baseball(where=(team=DQUOTETorontoDQUOTE))
+MPRINT(PRINT_REPORT):   out = sorteddataset;
+MPRINT(PRINT_REPORT):   by name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   Title "Roster of Toronto";
+MPRINT(PRINT_REPORT):   proc print data = sorteddataset;
+MPRINT(PRINT_REPORT):   var name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc datasets nodetails nolist;
+MPRINT(PRINT_REPORT):   delete sorteddataset;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc sort data = sashelp.baseball(where=(team=DQUOTECincinnatiDQUOTE))
+MPRINT(PRINT_REPORT):   out = sorteddataset;
+MPRINT(PRINT_REPORT):   by name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   Title "Roster of Cincinnati";
+MPRINT(PRINT_REPORT):   proc print data = sorteddataset;
+MPRINT(PRINT_REPORT):   var name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc datasets nodetails nolist;
+MPRINT(PRINT_REPORT):   delete sorteddataset;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc sort data = sashelp.baseball(where=(team=DQUOTESt LouisDQUOTE))
+MPRINT(PRINT_REPORT):   out = sorteddataset;
+MPRINT(PRINT_REPORT):   by name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   Title "Roster of St Louis";
+MPRINT(PRINT_REPORT):   proc print data = sorteddataset;
+MPRINT(PRINT_REPORT):   var name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc datasets nodetails nolist;
+MPRINT(PRINT_REPORT):   delete sorteddataset;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc sort data = sashelp.baseball(where=(team=DQUOTEOaklandDQUOTE))
+MPRINT(PRINT_REPORT):   out = sorteddataset;
+MPRINT(PRINT_REPORT):   by name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   Title "Roster of Oakland";
+MPRINT(PRINT_REPORT):   proc print data = sorteddataset;
+MPRINT(PRINT_REPORT):   var name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc datasets nodetails nolist;
+MPRINT(PRINT_REPORT):   delete sorteddataset;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc sort data = sashelp.baseball(where=(team=DQUOTELos AngelesDQUOTE))
+MPRINT(PRINT_REPORT):   out = sorteddataset;
+MPRINT(PRINT_REPORT):   by name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   Title "Roster of Los Angeles";
+MPRINT(PRINT_REPORT):   proc print data = sorteddataset;
+MPRINT(PRINT_REPORT):   var name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc datasets nodetails nolist;
+MPRINT(PRINT_REPORT):   delete sorteddataset;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc sort data = sashelp.baseball(where=(team=DQUOTEHoustonDQUOTE))
+MPRINT(PRINT_REPORT):   out = sorteddataset;
+MPRINT(PRINT_REPORT):   by name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   Title "Roster of Houston";
+MPRINT(PRINT_REPORT):   proc print data = sorteddataset;
+MPRINT(PRINT_REPORT):   var name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc datasets nodetails nolist;
+MPRINT(PRINT_REPORT):   delete sorteddataset;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc sort data = sashelp.baseball(where=(team=DQUOTECaliforniaDQUOTE))
+MPRINT(PRINT_REPORT):   out = sorteddataset;
+MPRINT(PRINT_REPORT):   by name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   Title "Roster of California";
+MPRINT(PRINT_REPORT):   proc print data = sorteddataset;
+MPRINT(PRINT_REPORT):   var name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc datasets nodetails nolist;
+MPRINT(PRINT_REPORT):   delete sorteddataset;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc sort data = sashelp.baseball(where=(team=DQUOTEClevelandDQUOTE))
+MPRINT(PRINT_REPORT):   out = sorteddataset;
+MPRINT(PRINT_REPORT):   by name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   Title "Roster of Cleveland";
+MPRINT(PRINT_REPORT):   proc print data = sorteddataset;
+MPRINT(PRINT_REPORT):   var name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc datasets nodetails nolist;
+MPRINT(PRINT_REPORT):   delete sorteddataset;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc sort data = sashelp.baseball(where=(team=DQUOTESeattleDQUOTE))
+MPRINT(PRINT_REPORT):   out = sorteddataset;
+MPRINT(PRINT_REPORT):   by name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   Title "Roster of Seattle";
+MPRINT(PRINT_REPORT):   proc print data = sorteddataset;
+MPRINT(PRINT_REPORT):   var name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc datasets nodetails nolist;
+MPRINT(PRINT_REPORT):   delete sorteddataset;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc sort data = sashelp.baseball(where=(team=DQUOTEPittsburghDQUOTE))
+MPRINT(PRINT_REPORT):   out = sorteddataset;
+MPRINT(PRINT_REPORT):   by name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   Title "Roster of Pittsburgh";
+MPRINT(PRINT_REPORT):   proc print data = sorteddataset;
+MPRINT(PRINT_REPORT):   var name position;
+MPRINT(PRINT_REPORT):   run;
+MPRINT(PRINT_REPORT):   proc datasets nodetails nolist;
+MPRINT(PRINT_REPORT):   delete sorteddataset;
+MPRINT(PRINT_REPORT):   run;
+NOTE: PROC SORT data=sashelp.baseball
+
+NOTE: Read 71 rows from sashelp.baseball.
+NOTE: Wrote sorteddataset (6 rows, 24 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Roster of Boston.
+NOTE: PROC PRINT data=sorteddataset
+
+NOTE: PROC PRINT completed: 6 observations printed, 2 variables
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting SORTEDDATASET (memtype=DATA).
+NOTE: 1 dataset(s) deleted.
+NOTE: PROC SORT data=sashelp.baseball
+
+NOTE: Read 71 rows from sashelp.baseball.
+NOTE: Wrote sorteddataset (9 rows, 24 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Roster of New York.
+NOTE: PROC PRINT data=sorteddataset
+
+NOTE: PROC PRINT completed: 9 observations printed, 2 variables
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting SORTEDDATASET (memtype=DATA).
+NOTE: 1 dataset(s) deleted.
+NOTE: PROC SORT data=sashelp.baseball
+
+NOTE: Read 71 rows from sashelp.baseball.
+NOTE: Wrote sorteddataset (3 rows, 24 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Roster of Minnesota.
+NOTE: PROC PRINT data=sorteddataset
+
+NOTE: PROC PRINT completed: 3 observations printed, 2 variables
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting SORTEDDATASET (memtype=DATA).
+NOTE: 1 dataset(s) deleted.
+NOTE: PROC SORT data=sashelp.baseball
+
+NOTE: Read 71 rows from sashelp.baseball.
+NOTE: Wrote sorteddataset (2 rows, 24 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Roster of San Diego.
+NOTE: PROC PRINT data=sorteddataset
+
+NOTE: PROC PRINT completed: 2 observations printed, 2 variables
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting SORTEDDATASET (memtype=DATA).
+NOTE: 1 dataset(s) deleted.
+NOTE: PROC SORT data=sashelp.baseball
+
+NOTE: Read 71 rows from sashelp.baseball.
+NOTE: Wrote sorteddataset (3 rows, 24 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Roster of Baltimore.
+NOTE: PROC PRINT data=sorteddataset
+
+NOTE: PROC PRINT completed: 3 observations printed, 2 variables
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting SORTEDDATASET (memtype=DATA).
+NOTE: 1 dataset(s) deleted.
+NOTE: PROC SORT data=sashelp.baseball
+
+NOTE: Read 71 rows from sashelp.baseball.
+NOTE: Wrote sorteddataset (1 rows, 24 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Roster of Kansas City.
+NOTE: PROC PRINT data=sorteddataset
+
+NOTE: PROC PRINT completed: 1 observations printed, 2 variables
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting SORTEDDATASET (memtype=DATA).
+NOTE: 1 dataset(s) deleted.
+NOTE: PROC SORT data=sashelp.baseball
+
+NOTE: Read 71 rows from sashelp.baseball.
+NOTE: Wrote sorteddataset (3 rows, 24 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Roster of Montreal.
+NOTE: PROC PRINT data=sorteddataset
+
+NOTE: PROC PRINT completed: 3 observations printed, 2 variables
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting SORTEDDATASET (memtype=DATA).
+NOTE: 1 dataset(s) deleted.
+NOTE: PROC SORT data=sashelp.baseball
+
+NOTE: Read 71 rows from sashelp.baseball.
+NOTE: Wrote sorteddataset (1 rows, 24 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Roster of Milwaukee.
+NOTE: PROC PRINT data=sorteddataset
+
+NOTE: PROC PRINT completed: 1 observations printed, 2 variables
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting SORTEDDATASET (memtype=DATA).
+NOTE: 1 dataset(s) deleted.
+NOTE: PROC SORT data=sashelp.baseball
+
+NOTE: Read 71 rows from sashelp.baseball.
+NOTE: Wrote sorteddataset (2 rows, 24 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Roster of Chicago.
+NOTE: PROC PRINT data=sorteddataset
+
+NOTE: PROC PRINT completed: 2 observations printed, 2 variables
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting SORTEDDATASET (memtype=DATA).
+NOTE: 1 dataset(s) deleted.
+NOTE: PROC SORT data=sashelp.baseball
+
+NOTE: Read 71 rows from sashelp.baseball.
+NOTE: Wrote sorteddataset (3 rows, 24 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Roster of Atlanta.
+NOTE: PROC PRINT data=sorteddataset
+
+NOTE: PROC PRINT completed: 3 observations printed, 2 variables
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting SORTEDDATASET (memtype=DATA).
+NOTE: 1 dataset(s) deleted.
+NOTE: PROC SORT data=sashelp.baseball
+
+NOTE: Read 71 rows from sashelp.baseball.
+NOTE: Wrote sorteddataset (4 rows, 24 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Roster of Philadelphia.
+NOTE: PROC PRINT data=sorteddataset
+
+NOTE: PROC PRINT completed: 4 observations printed, 2 variables
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting SORTEDDATASET (memtype=DATA).
+NOTE: 1 dataset(s) deleted.
+NOTE: PROC SORT data=sashelp.baseball
+
+NOTE: Read 71 rows from sashelp.baseball.
+NOTE: Wrote sorteddataset (3 rows, 24 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Roster of Detroit.
+NOTE: PROC PRINT data=sorteddataset
+
+NOTE: PROC PRINT completed: 3 observations printed, 2 variables
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting SORTEDDATASET (memtype=DATA).
+NOTE: 1 dataset(s) deleted.
+NOTE: PROC SORT data=sashelp.baseball
+
+NOTE: Read 71 rows from sashelp.baseball.
+NOTE: Wrote sorteddataset (3 rows, 24 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Roster of Toronto.
+NOTE: PROC PRINT data=sorteddataset
+
+NOTE: PROC PRINT completed: 3 observations printed, 2 variables
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting SORTEDDATASET (memtype=DATA).
+NOTE: 1 dataset(s) deleted.
+NOTE: PROC SORT data=sashelp.baseball
+
+NOTE: Read 71 rows from sashelp.baseball.
+NOTE: Wrote sorteddataset (6 rows, 24 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Roster of Cincinnati.
+NOTE: PROC PRINT data=sorteddataset
+
+NOTE: PROC PRINT completed: 6 observations printed, 2 variables
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting SORTEDDATASET (memtype=DATA).
+NOTE: 1 dataset(s) deleted.
+NOTE: PROC SORT data=sashelp.baseball
+
+NOTE: Read 71 rows from sashelp.baseball.
+NOTE: Wrote sorteddataset (6 rows, 24 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Roster of St Louis.
+NOTE: PROC PRINT data=sorteddataset
+
+NOTE: PROC PRINT completed: 6 observations printed, 2 variables
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting SORTEDDATASET (memtype=DATA).
+NOTE: 1 dataset(s) deleted.
+NOTE: PROC SORT data=sashelp.baseball
+
+NOTE: Read 71 rows from sashelp.baseball.
+NOTE: Wrote sorteddataset (3 rows, 24 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Roster of Oakland.
+NOTE: PROC PRINT data=sorteddataset
+
+NOTE: PROC PRINT completed: 3 observations printed, 2 variables
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting SORTEDDATASET (memtype=DATA).
+NOTE: 1 dataset(s) deleted.
+NOTE: PROC SORT data=sashelp.baseball
+
+NOTE: Read 71 rows from sashelp.baseball.
+NOTE: Wrote sorteddataset (3 rows, 24 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Roster of Los Angeles.
+NOTE: PROC PRINT data=sorteddataset
+
+NOTE: PROC PRINT completed: 3 observations printed, 2 variables
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting SORTEDDATASET (memtype=DATA).
+NOTE: 1 dataset(s) deleted.
+NOTE: PROC SORT data=sashelp.baseball
+
+NOTE: Read 71 rows from sashelp.baseball.
+NOTE: Wrote sorteddataset (3 rows, 24 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Roster of Houston.
+NOTE: PROC PRINT data=sorteddataset
+
+NOTE: PROC PRINT completed: 3 observations printed, 2 variables
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting SORTEDDATASET (memtype=DATA).
+NOTE: 1 dataset(s) deleted.
+NOTE: PROC SORT data=sashelp.baseball
+
+NOTE: Read 71 rows from sashelp.baseball.
+NOTE: Wrote sorteddataset (2 rows, 24 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Roster of California.
+NOTE: PROC PRINT data=sorteddataset
+
+NOTE: PROC PRINT completed: 2 observations printed, 2 variables
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting SORTEDDATASET (memtype=DATA).
+NOTE: 1 dataset(s) deleted.
+NOTE: PROC SORT data=sashelp.baseball
+
+NOTE: Read 71 rows from sashelp.baseball.
+NOTE: Wrote sorteddataset (2 rows, 24 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Roster of Cleveland.
+NOTE: PROC PRINT data=sorteddataset
+
+NOTE: PROC PRINT completed: 2 observations printed, 2 variables
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting SORTEDDATASET (memtype=DATA).
+NOTE: 1 dataset(s) deleted.
+NOTE: PROC SORT data=sashelp.baseball
+
+NOTE: Read 71 rows from sashelp.baseball.
+NOTE: Wrote sorteddataset (2 rows, 24 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Roster of Seattle.
+NOTE: PROC PRINT data=sorteddataset
+
+NOTE: PROC PRINT completed: 2 observations printed, 2 variables
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting SORTEDDATASET (memtype=DATA).
+NOTE: 1 dataset(s) deleted.
+NOTE: PROC SORT data=sashelp.baseball
+
+NOTE: Read 71 rows from sashelp.baseball.
+NOTE: Wrote sorteddataset (1 rows, 24 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Roster of Pittsburgh.
+NOTE: PROC PRINT data=sorteddataset
+
+NOTE: PROC PRINT completed: 1 observations printed, 2 variables
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting SORTEDDATASET (memtype=DATA).
+NOTE: 1 dataset(s) deleted.

@@ -1,0 +1,34 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA billionaires
+
+NOTE: Processing inline DATALINES (31 lines)
+
+NOTE: Read 31 rows from DATALINES.
+NOTE: Wrote billionaires (31 rows, 19 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset long_format has 17 observations and 3 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC SORT data=long_format
+
+NOTE: Read 17 rows from .
+NOTE: Wrote  (17 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC TRANSPOSE data=long_format
+
+NOTE: Created 13 rows.
+NOTE: Output written to /tmp/work/r_6082f7a353a24c0ca6c5862b84e38d3a/work/ce080623-cc03-4871-86c5-167379b6ae71/country_time_series.avro.
+NOTE: DATA country_time_series
+
+
+NOTE: Read 13 rows from country_time_series.
+NOTE: Wrote country_time_series (13 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Billionaire Counts by Country and Year (Wide).
+NOTE: PROC PRINT data=country_time_series
+
+NOTE: PROC PRINT completed: 13 observations printed, 4 variables

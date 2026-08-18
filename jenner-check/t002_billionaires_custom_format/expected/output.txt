@@ -1,0 +1,16 @@
+The FORMAT Procedure
+Format Name: $COUNTRY_FMT
+    Start            End    Label
+      CHE            CHE    Switzerland
+      CYP            CYP    Cyprus
+      DEU            DEU    Germany
+      FRA            FRA    France
+      GBR            GBR    United Kingdom
+      HKG            HKG    Hong Kong
+      KWT            KWT    Kuwait
+      NLD            NLD    Netherlands
+      PRT            PRT    Portugal
+      SWE            SWE    Sweden
+      TUR            TUR    Turkey
+   Taiwan         Taiwan    Taiwan
+      USA            USA    United States

@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_baseball_macro_report",
+  "source_file": "SAS_02_Advanced_Programming/SAS_02_Advanced_Programming.sas",
+  "source_blob_sha": "8815629e39203aa7d6cb988e96c9633ac2876e7c",
+  "source_commit": "516f0030049d4c8013a457b08645f2bdb8c601a6",
+  "notes": "PROC SQL SELECT INTO :team1- plus the %print_report macro (%do loop generating a per-team roster) over sashelp.baseball (built-in, no substitution needed)."
+}

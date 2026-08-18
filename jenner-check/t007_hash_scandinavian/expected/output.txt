@@ -1,0 +1,14 @@
+                                               Scandinavian Billionaires
+
+
+  Obs                  name        company_name  company_relationship    company_sector  company_type  gender  location  location_code  region          wealth_type          wealth_how    wealth_how_industry  wealth_inherited  rank  year  company_founded  age     location_gdp  wealth_bn
+-----  --------------------  ------------------  --------------------  ----------------  ------------  ------  --------  -------------  ------  -------------------  ------------------  ---------------------  ----------------  ----  ----  ---------------  ---  ---------------  ---------
+    1  Hans and Gad Rausing  Tetra Pak           relation              food packaging    new           male    Sweden    SWE            Europe  inherited            Traded Sectors      Consumer               father              10  1996             1951    0  288,000,000,000          9
+    2  Stefan Persson         H&M                relation               fashion           new          male    Sweden    SWE            Europe  inherited            Traded Sectors      Consumer               father              12  2014             1947   66                0       34.4
+    3  Ingvar Kamprad        IKEA                founder               furniture         new           male    Sweden    SWE            Europe  founder non-finance  Non-Traded Sectors  Retail, Restaurant     not inherited       17  2001             1943   74  240,000,000,000         13
+    4  Kirsten Rausing       Tetra Pak           relation              food packaging    new           female  Sweden    SWE            Europe  inherited            Traded Sectors      Consumer               3rd generation      31  2001             1951    0  240,000,000,000          9
+    5  Hans Rausing          Tetra Pak           relation              food packaging    new           male    Sweden    SWE            Europe  inherited            Traded Sectors      Consumer               father              40  2001             1951   74  240,000,000,000        7.7
+    6  Stefan Persson         H&M                relation               fashion           new          male    Sweden    SWE            Europe  inherited            Traded Sectors      Consumer               father              64  2001             1947   53  240,000,000,000        5.3
+    7  Hans Rausing          Tetra Pak           relation              food packaging    new           male    Sweden    SWE            Europe  inherited            Traded Sectors      Consumer               father              92  2014             1944   87                0         12
+    8  Antonia Johnson       Axel Johnson Group  relation              trade investment  new           female  Sweden    SWE            Europe  inherited            Financial           Diversified financial  4th generation     153  2014             1873   70                0        8.5
+

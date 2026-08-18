@@ -1,0 +1,19 @@
+                                     Billionaire Counts by Country and Year (Wide)
+
+
+  Obs         country  _2014  _1996  _2001
+-----  --------------  -----  -----  -----
+    1  Cyprus              1      0      0
+    2  France              0      1      0
+    3  Germany             0      1      0
+    4  Hong Kong           1      0      0
+    5  Kuwait              1      0      0
+    6  Netherlands         1      0      0
+    7  Portugal            1      0      0
+    8  Sweden              3      1      4
+    9  Switzerland         0      0      1
+   10  Taiwan              0      1      0
+   11  Turkey              0      0      1
+   12  United Kingdom      1      0      0
+   13  United States       6      4      2
+

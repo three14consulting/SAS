@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_hash_scandinavian",
+  "source_file": "SAS_02_Advanced_Programming/SAS_02_Advanced_Programming.sas",
+  "source_blob_sha": "8815629e39203aa7d6cb988e96c9633ac2876e7c",
+  "source_commit": "516f0030049d4c8013a457b08645f2bdb8c601a6",
+  "notes": "Hash table lookup filtering billionaires down to Scandinavian countries (NOR/FIN/SWE/ISL); original cross-referenced SAS_01's output library via a second LIBNAME, inlined here so the bundle is self-contained; same billionaires sample (includes several Swedish entries)."
+}
